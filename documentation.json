@@ -1,0 +1,553 @@
+{
+    "pipes": [],
+    "interfaces": [
+        {
+            "name": "User",
+            "id": "interface-User-d4821beac0e4a852e513391b7470981c4353fdd95a18628bb68136c8695b489ee15b926e2e5031bc26cf30e1508e0a362c3ee13a06734702b4d15af140e485d5",
+            "file": "src/stories/user.ts",
+            "deprecated": false,
+            "deprecationMessage": "",
+            "type": "interface",
+            "sourceCode": "export interface User {\n  name: string;\n}\n",
+            "properties": [
+                {
+                    "name": "name",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 2
+                }
+            ],
+            "indexSignatures": [],
+            "kind": 171,
+            "methods": [],
+            "extends": []
+        }
+    ],
+    "injectables": [],
+    "guards": [],
+    "interceptors": [],
+    "classes": [],
+    "directives": [],
+    "components": [
+        {
+            "name": "App",
+            "id": "component-App-8417c9daf9d59cdd75c3e5b83ccd0aeb01bfc5430253146839e52bf931ea5fcabf6579b0e88d802e3cef2cf212efcb1b73c0a3c1e74c2105337bc217e055113d",
+            "file": "src/app/app.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-root",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./app.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [],
+            "outputsClass": [],
+            "propertiesClass": [
+                {
+                    "name": "title",
+                    "defaultValue": "signal('apresentacao')",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 11,
+                    "modifierKind": [
+                        124,
+                        148
+                    ]
+                }
+            ],
+            "methodsClass": [],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": false,
+            "imports": [
+                {
+                    "name": "RouterOutlet"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component, signal } from '@angular/core';\nimport { RouterOutlet } from '@angular/router';\n\n@Component({\n  selector: 'app-root',\n  imports: [RouterOutlet],\n  templateUrl: './app.html',\n  styleUrl: './app.sass'\n})\nexport class App {\n  protected readonly title = signal('apresentacao');\n}\n",
+            "styleUrl": "./app.sass",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "templateData": "<router-outlet><router-outlet/>"
+        },
+        {
+            "name": "ButtonComponent",
+            "id": "component-ButtonComponent-d7bf0323e6da130e2609e2af0117b4a8d7cd874132206af50bf43dfc37044485fe50f2867ea76525730dd195b9b95a43802a12dadc6ad5cd7bf2faa07f19f0da",
+            "file": "src/stories/button.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "storybook-button",
+            "styleUrls": [
+                "./button.css"
+            ],
+            "styles": [],
+            "template": " <button  type=\"button\"\n  (click)=\"onClick.emit($event)\"\n  [ngClass]=\"classes\"\n  [ngStyle]=\"{ 'background-color': backgroundColor }\"\n>\n  {{ label }}\n</button>",
+            "templateUrl": [],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [
+                {
+                    "name": "backgroundColor",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "rawdescription": "\nWhat background color to use",
+                    "description": "<p>What background color to use</p>\n",
+                    "line": 25,
+                    "type": "string",
+                    "decorators": []
+                },
+                {
+                    "name": "label",
+                    "defaultValue": "'Button'",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "pos": 760,
+                            "end": 773,
+                            "kind": 327,
+                            "id": 0,
+                            "flags": 16842752,
+                            "modifierFlagsCache": 0,
+                            "transformFlags": 0,
+                            "tagName": {
+                                "pos": 761,
+                                "end": 769,
+                                "kind": 80,
+                                "id": 0,
+                                "flags": 16842752,
+                                "transformFlags": 0,
+                                "escapedText": "required"
+                            },
+                            "comment": ""
+                        }
+                    ],
+                    "rawdescription": "\n\nButton contents\n\n",
+                    "description": "<p>Button contents</p>\n",
+                    "line": 37,
+                    "type": "string",
+                    "decorators": []
+                },
+                {
+                    "name": "primary",
+                    "defaultValue": "false",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "rawdescription": "\nIs this the principal call to action on the page?",
+                    "description": "<p>Is this the principal call to action on the page?</p>\n",
+                    "line": 21,
+                    "type": "boolean",
+                    "decorators": []
+                },
+                {
+                    "name": "size",
+                    "defaultValue": "'medium'",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "rawdescription": "\nHow large should the button be?",
+                    "description": "<p>How large should the button be?</p>\n",
+                    "line": 29,
+                    "type": "\"small\" | \"medium\" | \"large\"",
+                    "decorators": []
+                }
+            ],
+            "outputsClass": [
+                {
+                    "name": "onClick",
+                    "defaultValue": "new EventEmitter<Event>()",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "rawdescription": "\nOptional click handler",
+                    "description": "<p>Optional click handler</p>\n",
+                    "line": 41,
+                    "type": "EventEmitter"
+                }
+            ],
+            "propertiesClass": [],
+            "methodsClass": [],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [
+                {
+                    "name": "CommonModule",
+                    "type": "module"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { CommonModule } from '@angular/common';\nimport { Component, Input, Output, EventEmitter } from '@angular/core';\n\n@Component({\n  selector: 'storybook-button',\n  standalone: true,\n  imports: [CommonModule],\n  template: ` <button\n  type=\"button\"\n  (click)=\"onClick.emit($event)\"\n  [ngClass]=\"classes\"\n  [ngStyle]=\"{ 'background-color': backgroundColor }\"\n>\n  {{ label }}\n</button>`,\n  styleUrls: ['./button.css'],\n})\nexport class ButtonComponent {\n  /** Is this the principal call to action on the page? */\n  @Input()\n  primary = false;\n\n  /** What background color to use */\n  @Input()\n  backgroundColor?: string;\n\n  /** How large should the button be? */\n  @Input()\n  size: 'small' | 'medium' | 'large' = 'medium';\n\n  /**\n   * Button contents\n   *\n   * @required\n   */\n  @Input()\n  label = 'Button';\n\n  /** Optional click handler */\n  @Output()\n  onClick = new EventEmitter<Event>();\n\n  public get classes(): string[] {\n    const mode = this.primary ? 'storybook-button--primary' : 'storybook-button--secondary';\n\n    return ['storybook-button', `storybook-button--${this.size}`, mode];\n  }\n}\n",
+            "assetsDirs": [],
+            "styleUrlsData": [
+                {
+                    "data": ".storybook-button {\n  display: inline-block;\n  cursor: pointer;\n  border: 0;\n  border-radius: 3em;\n  font-weight: 700;\n  line-height: 1;\n  font-family: 'Nunito Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;\n}\n.storybook-button--primary {\n  background-color: #555ab9;\n  color: white;\n}\n.storybook-button--secondary {\n  box-shadow: rgba(0, 0, 0, 0.15) 0px 0px 0px 1px inset;\n  background-color: transparent;\n  color: #333;\n}\n.storybook-button--small {\n  padding: 10px 16px;\n  font-size: 12px;\n}\n.storybook-button--medium {\n  padding: 11px 20px;\n  font-size: 14px;\n}\n.storybook-button--large {\n  padding: 12px 24px;\n  font-size: 16px;\n}\n",
+                    "styleUrl": "./button.css"
+                }
+            ],
+            "stylesData": "",
+            "extends": [],
+            "accessors": {
+                "classes": {
+                    "name": "classes",
+                    "getSignature": {
+                        "name": "classes",
+                        "type": "[]",
+                        "returnType": "string[]",
+                        "line": 43
+                    }
+                }
+            }
+        },
+        {
+            "name": "HeaderComponent",
+            "id": "component-HeaderComponent-48b9abe37706bc42f20cfa97ed9f943678344ea7d254c0c82183c657750c2191b43486fe730c778627b2ea6aa0e2f33a7abcf3ce08b68ad18b062ad99ea97acb",
+            "file": "src/stories/header.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "storybook-header",
+            "styleUrls": [
+                "./header.css"
+            ],
+            "styles": [],
+            "template": "<header>  <div class=\"storybook-header\">\n    <div>\n      <svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n        <g fill=\"none\" fillRule=\"evenodd\">\n          <path\n            d=\"M10 0h12a10 10 0 0110 10v12a10 10 0 01-10 10H10A10 10 0 010 22V10A10 10 0 0110 0z\"\n            fill=\"#FFF\"\n          />\n          <path\n            d=\"M5.3 10.6l10.4 6v11.1l-10.4-6v-11zm11.4-6.2l9.7 5.5-9.7 5.6V4.4z\"\n            fill=\"#555AB9\"\n          />\n          <path d=\"M27.2 10.6v11.2l-10.5 6V16.5l10.5-6zM15.7 4.4v11L6 10l9.7-5.5z\" fill=\"#91BAF8\" />\n        </g>\n      </svg>\n      <h1>Acme</h1>\n    </div>\n    <div>\n      <div *ngIf=\"user\">\n        <span class=\"welcome\">\n          Welcome, <b>{{ user.name }}</b\n          >!\n        </span>\n        <storybook-button\n          *ngIf=\"user\"\n          size=\"small\"\n          (onClick)=\"onLogout.emit($event)\"\n          label=\"Log out\"\n        ></storybook-button>\n      </div>\n      <div *ngIf=\"!user\">\n        <storybook-button\n          *ngIf=\"!user\"\n          size=\"small\"\n          class=\"margin-left\"\n          (onClick)=\"onLogin.emit($event)\"\n          label=\"Log in\"\n        ></storybook-button>\n        <storybook-button\n          *ngIf=\"!user\"\n          size=\"small\"\n          [primary]=\"true\"\n          class=\"margin-left\"\n          (onClick)=\"onCreateAccount.emit($event)\"\n          label=\"Sign up\"\n        ></storybook-button>\n      </div>\n    </div>\n  </div>\n</header>",
+            "templateUrl": [],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [
+                {
+                    "name": "user",
+                    "defaultValue": "null",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "line": 66,
+                    "type": "User | null",
+                    "decorators": []
+                }
+            ],
+            "outputsClass": [
+                {
+                    "name": "onCreateAccount",
+                    "defaultValue": "new EventEmitter<Event>()",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "line": 75,
+                    "type": "EventEmitter"
+                },
+                {
+                    "name": "onLogin",
+                    "defaultValue": "new EventEmitter<Event>()",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "line": 69,
+                    "type": "EventEmitter"
+                },
+                {
+                    "name": "onLogout",
+                    "defaultValue": "new EventEmitter<Event>()",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "line": 72,
+                    "type": "EventEmitter"
+                }
+            ],
+            "propertiesClass": [],
+            "methodsClass": [],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [
+                {
+                    "name": "CommonModule",
+                    "type": "module"
+                },
+                {
+                    "name": "ButtonComponent",
+                    "type": "component"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component, Input, Output, EventEmitter } from '@angular/core';\nimport { CommonModule } from '@angular/common';\n\nimport { ButtonComponent } from './button.component';\nimport type { User } from './user';\n\n@Component({\n  selector: 'storybook-header',\n  standalone: true,\n  imports: [CommonModule, ButtonComponent],\n  template: `<header>\n  <div class=\"storybook-header\">\n    <div>\n      <svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" xmlns=\"http://www.w3.org/2000/svg\">\n        <g fill=\"none\" fillRule=\"evenodd\">\n          <path\n            d=\"M10 0h12a10 10 0 0110 10v12a10 10 0 01-10 10H10A10 10 0 010 22V10A10 10 0 0110 0z\"\n            fill=\"#FFF\"\n          />\n          <path\n            d=\"M5.3 10.6l10.4 6v11.1l-10.4-6v-11zm11.4-6.2l9.7 5.5-9.7 5.6V4.4z\"\n            fill=\"#555AB9\"\n          />\n          <path d=\"M27.2 10.6v11.2l-10.5 6V16.5l10.5-6zM15.7 4.4v11L6 10l9.7-5.5z\" fill=\"#91BAF8\" />\n        </g>\n      </svg>\n      <h1>Acme</h1>\n    </div>\n    <div>\n      <div *ngIf=\"user\">\n        <span class=\"welcome\">\n          Welcome, <b>{{ user.name }}</b\n          >!\n        </span>\n        <storybook-button\n          *ngIf=\"user\"\n          size=\"small\"\n          (onClick)=\"onLogout.emit($event)\"\n          label=\"Log out\"\n        ></storybook-button>\n      </div>\n      <div *ngIf=\"!user\">\n        <storybook-button\n          *ngIf=\"!user\"\n          size=\"small\"\n          class=\"margin-left\"\n          (onClick)=\"onLogin.emit($event)\"\n          label=\"Log in\"\n        ></storybook-button>\n        <storybook-button\n          *ngIf=\"!user\"\n          size=\"small\"\n          [primary]=\"true\"\n          class=\"margin-left\"\n          (onClick)=\"onCreateAccount.emit($event)\"\n          label=\"Sign up\"\n        ></storybook-button>\n      </div>\n    </div>\n  </div>\n</header>`,\n  styleUrls: ['./header.css'],\n})\nexport class HeaderComponent {\n  @Input()\n  user: User | null = null;\n\n  @Output()\n  onLogin = new EventEmitter<Event>();\n\n  @Output()\n  onLogout = new EventEmitter<Event>();\n\n  @Output()\n  onCreateAccount = new EventEmitter<Event>();\n}\n",
+            "assetsDirs": [],
+            "styleUrlsData": [
+                {
+                    "data": ".storybook-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  border-bottom: 1px solid rgba(0, 0, 0, 0.1);\n  padding: 15px 20px;\n  font-family: 'Nunito Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;\n}\n\n.storybook-header svg {\n  display: inline-block;\n  vertical-align: top;\n}\n\n.storybook-header h1 {\n  display: inline-block;\n  vertical-align: top;\n  margin: 6px 0 6px 10px;\n  font-weight: 700;\n  font-size: 20px;\n  line-height: 1;\n}\n\n.storybook-header button + button {\n  margin-left: 10px;\n}\n\n.storybook-header .welcome {\n  margin-right: 10px;\n  color: #333;\n  font-size: 14px;\n}\n",
+                    "styleUrl": "./header.css"
+                }
+            ],
+            "stylesData": "",
+            "extends": []
+        },
+        {
+            "name": "Home",
+            "id": "component-Home-33c6d7fd779d9c0a58208fac1bb4509645189d3fc50eab6c1cfffa613f7ef9e18e2a75ecd3201a9280755cf0d73abdfe6c99a54f62646a6f489b8ec3772bc445",
+            "file": "src/app/pages/home/home.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-home",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./home.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [],
+            "outputsClass": [],
+            "propertiesClass": [],
+            "methodsClass": [],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-home',\n  imports: [],\n  templateUrl: './home.html',\n  styleUrl: './home.sass',\n  standalone: true\n})\nexport class Home {\n\n}\n",
+            "styleUrl": "./home.sass",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "templateData": "<!-- Landing \"Atomic Architecture\" — 100% TailwindCSS -->\n<main class=\"min-h-screen bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950 text-slate-100 selection:bg-indigo-500/30 selection:text-white\">\n  <!-- Topbar -->\n  <nav class=\"sticky top-0 z-50 border-b border-white/10 bg-slate-950/70 backdrop-blur\">\n    <div class=\"mx-auto max-w-7xl px-6 py-4 flex items-center justify-between\">\n      <a href=\"#top\" class=\"flex items-center gap-3\">\n        <span class=\"inline-flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-blue-600 font-extrabold\">A</span>\n        <span class=\"text-sm tracking-widest uppercase text-slate-300\">Atomic Architecture</span>\n      </a>\n      <div class=\"hidden md:flex items-center gap-6 text-slate-300 text-sm\">\n        <a href=\"#o-que-e\" class=\"hover:text-white transition\">O que é</a>\n        <a href=\"#pilares\" class=\"hover:text-white transition\">Pilares</a>\n        <a href=\"#vantagens\" class=\"hover:text-white transition\">Vantagens</a>\n        <a href=\"#desvantagens\" class=\"hover:text-white transition\">Desvantagens</a>\n        <a href=\"#matriz\" class=\"hover:text-white transition\">Matriz</a>\n        <a href=\"#anti\" class=\"hover:text-white transition\">Anti-patterns</a>\n        <a href=\"#faq\" class=\"hover:text-white transition\">FAQ</a>\n      </div>\n      <div class=\"flex items-center gap-3\">\n        <a href=\"#start\" class=\"rounded-xl bg-gradient-to-r from-indigo-600 to-blue-600 px-4 py-2 text-xs font-semibold shadow-lg hover:to-indigo-700 transition\">\n          Adotar agora\n        </a>\n      </div>\n    </div>\n  </nav>\n\n  <!-- Hero -->\n  <header id=\"top\" class=\"relative overflow-hidden\">\n    <div class=\"absolute inset-0 -z-10 opacity-40 pointer-events-none\">\n      <div class=\"absolute -top-24 left-1/2 h-[28rem] w-[48rem] -translate-x-1/2 rounded-full bg-gradient-to-r from-indigo-600 to-blue-600 blur-3xl\"></div>\n    </div>\n    <div class=\"mx-auto max-w-7xl px-6 pt-16 pb-14 text-center\">\n      <span class=\"mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-3 py-1 text-xs text-slate-300\">\n        <span class=\"h-2 w-2 rounded-full bg-emerald-400\"></span> Governança de UI focada em escala\n      </span>\n      <h1 class=\"mx-auto max-w-5xl text-5xl md:text-6xl font-black tracking-tight\">\n        Arquitetura <span class=\"bg-gradient-to-br from-white to-slate-300 bg-clip-text text-transparent\">Atomic</span> para\n        <span class=\"bg-gradient-to-br from-indigo-200 to-blue-200 bg-clip-text text-transparent\">front-ends de produção</span>\n      </h1>\n      <p class=\"mx-auto mt-6 max-w-3xl text-slate-300\">\n        Componentização granular, design system alinhado e pipeline previsível. Menos atrito, mais throughput.\n      </p>\n      <div class=\"mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row\">\n        <a href=\"#pilares\" class=\"rounded-xl bg-white px-5 py-3 text-sm font-semibold text-slate-900 shadow-lg hover:shadow-xl transition\">Ver estrutura</a>\n        <a href=\"#vantagens\" class=\"rounded-xl border border-white/15 px-5 py-3 text-sm text-slate-200 hover:bg-white/5 transition\">Entender ROI</a>\n      </div>\n      <!-- KPIs -->\n      <div class=\"mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-4 sm:grid-cols-4\">\n        <div class=\"rounded-2xl border border-white/10 bg-white/5 p-4 text-center\">\n          <div class=\"text-2xl font-black\">+3.1x</div>\n          <div class=\"text-xs text-slate-300\">Reuso de componentes</div>\n        </div>\n        <div class=\"rounded-2xl border border-white/10 bg-white/5 p-4 text-center\">\n          <div class=\"text-2xl font-black\">-42%</div>\n          <div class=\"text-xs text-slate-300\">Lead time de UI</div>\n        </div>\n        <div class=\"rounded-2xl border border-white/10 bg-white/5 p-4 text-center\">\n          <div class=\"text-2xl font-black\">A+</div>\n          <div class=\"text-xs text-slate-300\">Consistência visual</div>\n        </div>\n        <div class=\"rounded-2xl border border-white/10 bg-white/5 p-4 text-center\">\n          <div class=\"text-2xl font-black\">↓ retrabalho</div>\n          <div class=\"text-xs text-slate-300\">Menos CSS colateral</div>\n        </div>\n      </div>\n    </div>\n  </header>\n\n  <!-- O que é -->\n  <section id=\"o-que-e\" class=\"mx-auto max-w-7xl px-6 pb-16\">\n    <div class=\"grid gap-8 lg:grid-cols-2 items-center\">\n      <div class=\"relative\">\n        <div class=\"absolute -inset-1 rounded-2xl bg-gradient-to-tr from-indigo-600/40 to-blue-600/40 blur\"></div>\n        <div class=\"relative rounded-2xl border border-white/10 bg-slate-900/70 p-6 shadow-2xl\">\n          <h2 class=\"text-2xl font-bold\">O que é Arquitetura Atomic?</h2>\n          <p class=\"mt-3 text-slate-300\">\n            Um modelo de decomposição onde a UI é construída de baixo para cima: <strong>Átomos → Moléculas → Organismos → Templates → Páginas</strong>.\n            O objetivo é maximizar reuso, previsibilidade e coesão com o design system.\n          </p>\n          <pre class=\"mt-5 text-xs leading-relaxed rounded-xl border border-white/10 bg-slate-950/60 p-4 overflow-auto\">\nsrc/\n └─ app/\n    ├─ components/\n    │  ├─ atoms/      (inputs, buttons, badges…)\n    │  ├─ molecules/  (input+label, cards…)\n    │  └─ organisms/  (forms, navbars, tables…)\n    ├─ templates/     (layouts com slots)\n    └─ pages/         (rotas; composição de templates + organisms)\n          </pre>\n        </div>\n      </div>\n      <div class=\"space-y-6\">\n        <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n          <h3 class=\"font-semibold\">Mindset</h3>\n          <p class=\"mt-2 text-sm text-slate-300\">Design tokens → primitives → composição incremental. Contratos explícitos, tipagem rígida, estados previsíveis.</p>\n        </div>\n        <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n          <h3 class=\"font-semibold\">Entrega</h3>\n          <p class=\"mt-2 text-sm text-slate-300\">Stories, docs vivas e catálogo navegável. Testes focados onde a mudança dói: interações em moléculas/organismos.</p>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- Pilares -->\n  <section id=\"pilares\" class=\"mx-auto max-w-7xl px-6 pb-6\">\n    <h2 class=\"text-center text-2xl font-bold mb-8\">Pilares (níveis de composição)</h2>\n    <div class=\"grid gap-6 md:grid-cols-3 lg:grid-cols-5\">\n      <!-- Atom -->\n      <article class=\"rounded-2xl border border-white/10 bg-white/5 p-6 hover:-translate-y-1 transition shadow-lg\">\n        <div class=\"mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600/80\">A</div>\n        <h3 class=\"font-semibold\">Átomos</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Primitivos indivisíveis (tipografia, botões, inputs). Contratos mínimos, alta reutilização.</p>\n      </article>\n      <!-- Molecule -->\n      <article class=\"rounded-2xl border border-white/10 bg-white/5 p-6 hover:-translate-y-1 transition shadow-lg\">\n        <div class=\"mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-emerald-600/80\">M</div>\n        <h3 class=\"font-semibold\">Moléculas</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Combinações funcionais (ex.: input + label + help). Responsáveis por UX micro.</p>\n      </article>\n      <!-- Organism -->\n      <article class=\"rounded-2xl border border-white/10 bg-white/5 p-6 hover:-translate-y-1 transition shadow-lg\">\n        <div class=\"mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-fuchsia-600/80\">O</div>\n        <h3 class=\"font-semibold\">Organismos</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Blocos complexos (formulários, headers, tabelas). Orquestram estados e acessibilidade.</p>\n      </article>\n      <!-- Template -->\n      <article class=\"rounded-2xl border border-white/10 bg-white/5 p-6 hover:-translate-y-1 transition shadow-lg\">\n        <div class=\"mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600/80\">T</div>\n        <h3 class=\"font-semibold\">Templates</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Layout padrão com slots. Define regiões, não conteúdo final.</p>\n      </article>\n      <!-- Page -->\n      <article class=\"rounded-2xl border border-white/10 bg-white/5 p-6 hover:-translate-y-1 transition shadow-lg\">\n        <div class=\"mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-amber-600/80\">P</div>\n        <h3 class=\"font-semibold\">Páginas</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Instâncias reais de negócio. Colam dados + template + organismos.</p>\n      </article>\n    </div>\n  </section>\n\n  <!-- Vantagens -->\n  <section id=\"vantagens\" class=\"mx-auto max-w-7xl px-6 py-12\">\n    <h2 class=\"text-center text-2xl font-bold mb-8\">Vantagens (por que adotar)</h2>\n    <div class=\"grid gap-6 md:grid-cols-2 lg:grid-cols-3\">\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Escala & Reuso</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Explode reutilização, reduz duplicidade e viabiliza bibliotecas cross-app.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Consistência</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">UI homogênea, aderente ao design system. Menos drift visual, menos CSS ad-hoc.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Testabilidade</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Testes focados nas unidades de maior risco (moléculas/organismos), com mocks previsíveis.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Paralelismo</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Squads trabalham em níveis distintos sem pisar no mesmo código.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Docs vivas</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Storybook/Compodoc viram a fonte da verdade. Onboarding acelerado.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Convergência DX</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Menos acoplamento, contratos claros, previsibilidade de build e deploy.</p>\n      </div>\n    </div>\n  </section>\n\n  <!-- Desvantagens -->\n  <section id=\"desvantagens\" class=\"mx-auto max-w-7xl px-6 pb-12\">\n    <h2 class=\"text-center text-2xl font-bold mb-8\">Desvantagens (trade-offs reais)</h2>\n    <div class=\"grid gap-6 md:grid-cols-2 lg:grid-cols-3\">\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Overhead inicial</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Estrutura de pastas, naming e stories exigem disciplina e tempo de setup.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Granularidade excessiva</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Quebrar demais aumenta boilerplate e complexidade cognitiva.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Desvio atômico</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Atalhos fora da hierarquia criam dívidas e inconsistência visual.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Curva de aprendizagem</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Onboarding mais denso para times sem experiência em design systems.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Alinhamento design/dev</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Sem tokens sólidos, a arquitetura perde tração e vira cerimonial.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Fit de projeto</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Apps pequenos podem não capturar ROI — risco de overengineering.</p>\n      </div>\n    </div>\n  </section>\n\n  <!-- Matriz de decisão -->\n  <section id=\"matriz\" class=\"mx-auto max-w-7xl px-6 pb-16\">\n    <h2 class=\"text-center text-2xl font-bold mb-6\">Matriz de decisão (adotar ou não)</h2>\n    <div class=\"overflow-hidden rounded-2xl border border-white/10 bg-slate-900/60\">\n      <div class=\"grid grid-cols-2 md:grid-cols-4 divide-x divide-white/10\">\n        <div class=\"p-5\">\n          <div class=\"text-xs text-slate-400\">Cenário</div>\n          <div class=\"mt-1 font-semibold\">Multi-app / multi-squad</div>\n          <div class=\"mt-2 text-sm text-emerald-300\">Indicado</div>\n        </div>\n        <div class=\"p-5\">\n          <div class=\"text-xs text-slate-400\">Cenário</div>\n          <div class=\"mt-1 font-semibold\">Roadmap longo (12m+)</div>\n          <div class=\"mt-2 text-sm text-emerald-300\">Indicado</div>\n        </div>\n        <div class=\"p-5\">\n          <div class=\"text-xs text-slate-400\">Cenário</div>\n          <div class=\"mt-1 font-semibold\">MVP curto e descartável</div>\n          <div class=\"mt-2 text-sm text-amber-300\">Talvez</div>\n        </div>\n        <div class=\"p-5\">\n          <div class=\"text-xs text-slate-400\">Cenário</div>\n          <div class=\"mt-1 font-semibold\">Time júnior + prazo crítico</div>\n          <div class=\"mt-2 text-sm text-rose-300\">Desaconselhado</div>\n        </div>\n      </div>\n    </div>\n  </section>\n\n  <!-- Anti-patterns -->\n  <section id=\"anti\" class=\"mx-auto max-w-7xl px-6 pb-16\">\n    <h2 class=\"text-center text-2xl font-bold mb-8\">Anti-patterns (evite a todo custo)</h2>\n    <div class=\"grid gap-6 md:grid-cols-2\">\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Moléculas stateful demais</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Estado complexo em níveis baixos quebra reuso. Promova estado para organismos/páginas.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Forkar átomo para cada caso</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Crie <em>variants</em>, não clones. Manutenção explode com forks.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Naming ambíguo</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Nomes sem semântica geram uso indevido. Padrões e lint de nomenclatura ajudam.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-white/5 p-6\">\n        <h3 class=\"font-semibold\">Ignorar tokens</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Sem tokens, não há consistência. Centralize cores, espaçamentos e tipografia.</p>\n      </div>\n    </div>\n  </section>\n\n  <!-- FAQ -->\n  <section id=\"faq\" class=\"mx-auto max-w-7xl px-6 pb-24\">\n    <h2 class=\"text-center text-2xl font-bold mb-8\">FAQ executivo</h2>\n    <div class=\"grid gap-6 md:grid-cols-2\">\n      <div class=\"rounded-2xl border border-white/10 bg-slate-900/60 p-6\">\n        <h3 class=\"font-semibold\">Serve para qualquer escala?</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Funciona melhor em produtos duradouros, multi-equipe e com design system ativo.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-slate-900/60 p-6\">\n        <h3 class=\"font-semibold\">Como inicio sem travar prazo?</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Comece pelos átomos críticos e uma página core. Evolua por <em>vertical slices</em>.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-slate-900/60 p-6\">\n        <h3 class=\"font-semibold\">Como medir ROI?</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Indicadores: reuso, delta de bugs visuais, lead time de features e taxa de retrabalho.</p>\n      </div>\n      <div class=\"rounded-2xl border border-white/10 bg-slate-900/60 p-6\">\n        <h3 class=\"font-semibold\">Tailwind ajuda?</h3>\n        <p class=\"mt-2 text-sm text-slate-300\">Sim. Facilita primitives, variants e removes CSS acidental, acelerando entrega.</p>\n      </div>\n    </div>\n  </section>\n\n  <!-- Footer -->\n  <footer class=\"border-t border-white/10 py-10 text-center text-sm text-slate-400\">\n    <div class=\"mx-auto max-w-7xl px-6\">\n      © 2025 Atomic Architecture. Operacionalize design em escala.\n    </div>\n  </footer>\n</main>\n"
+        },
+        {
+            "name": "PageComponent",
+            "id": "component-PageComponent-21dd6eb370b4983b5c21c84d40e6f54d266a9d9af9889e6e76b35c43058bd53b3e451bad089d5adf4bea46647ba10265a2fa8cb15630398e75636307d4817fc6",
+            "file": "src/stories/page.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "storybook-page",
+            "styleUrls": [
+                "./page.css"
+            ],
+            "styles": [],
+            "template": "<article>  <storybook-header\n    [user]=\"user\"\n    (onLogout)=\"doLogout()\"\n    (onLogin)=\"doLogin()\"\n    (onCreateAccount)=\"doCreateAccount()\"\n  ></storybook-header>\n  <section class=\"storybook-page\">\n    <h2>Pages in Storybook</h2>\n    <p>\n      We recommend building UIs with a\n      <a href=\"https://componentdriven.org\" target=\"_blank\" rel=\"noopener noreferrer\">\n        <strong>component-driven</strong>\n      </a>\n      process starting with atomic components and ending with pages.\n    </p>\n    <p>\n      Render pages with mock data. This makes it easy to build and review page states without\n      needing to navigate to them in your app. Here are some handy patterns for managing page data\n      in Storybook:\n    </p>\n    <ul>\n      <li>\n        Use a higher-level connected component. Storybook helps you compose such data from the\n        \"args\" of child component stories\n      </li>\n      <li>\n        Assemble data in the page component from your services. You can mock these services out\n        using Storybook.\n      </li>\n    </ul>\n    <p>\n      Get a guided tutorial on component-driven development at\n      <a href=\"https://storybook.js.org/tutorials/\" target=\"_blank\" rel=\"noopener noreferrer\">\n        Storybook tutorials\n      </a>\n      . Read more in the\n      <a href=\"https://storybook.js.org/docs\" target=\"_blank\" rel=\"noopener noreferrer\"> docs </a>\n      .\n    </p>\n    <div class=\"tip-wrapper\">\n      <span class=\"tip\">Tip</span> Adjust the width of the canvas with the\n      <svg width=\"10\" height=\"10\" viewBox=\"0 0 12 12\" xmlns=\"http://www.w3.org/2000/svg\">\n        <g fill=\"none\" fillRule=\"evenodd\">\n          <path\n            d=\"M1.5 5.2h4.8c.3 0 .5.2.5.4v5.1c-.1.2-.3.3-.4.3H1.4a.5.5 0 01-.5-.4V5.7c0-.3.2-.5.5-.5zm0-2.1h6.9c.3 0 .5.2.5.4v7a.5.5 0 01-1 0V4H1.5a.5.5 0 010-1zm0-2.1h9c.3 0 .5.2.5.4v9.1a.5.5 0 01-1 0V2H1.5a.5.5 0 010-1zm4.3 5.2H2V10h3.8V6.2z\"\n            id=\"a\"\n            fill=\"#999\"\n          />\n        </g>\n      </svg>\n      Viewports addon in the toolbar\n    </div>\n  </section>\n</article>",
+            "templateUrl": [],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [],
+            "outputsClass": [],
+            "propertiesClass": [
+                {
+                    "name": "user",
+                    "defaultValue": "null",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "User | null",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 69
+                }
+            ],
+            "methodsClass": [
+                {
+                    "name": "doCreateAccount",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 79,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "doLogin",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 75,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "doLogout",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 71,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [
+                {
+                    "name": "CommonModule",
+                    "type": "module"
+                },
+                {
+                    "name": "HeaderComponent",
+                    "type": "component"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component } from '@angular/core';\nimport { CommonModule } from '@angular/common';\n\nimport { HeaderComponent } from './header.component';\nimport type { User } from './user';\n\n@Component({\n  selector: 'storybook-page',\n  standalone: true,\n  imports: [CommonModule, HeaderComponent],\n  template: `<article>\n  <storybook-header\n    [user]=\"user\"\n    (onLogout)=\"doLogout()\"\n    (onLogin)=\"doLogin()\"\n    (onCreateAccount)=\"doCreateAccount()\"\n  ></storybook-header>\n  <section class=\"storybook-page\">\n    <h2>Pages in Storybook</h2>\n    <p>\n      We recommend building UIs with a\n      <a href=\"https://componentdriven.org\" target=\"_blank\" rel=\"noopener noreferrer\">\n        <strong>component-driven</strong>\n      </a>\n      process starting with atomic components and ending with pages.\n    </p>\n    <p>\n      Render pages with mock data. This makes it easy to build and review page states without\n      needing to navigate to them in your app. Here are some handy patterns for managing page data\n      in Storybook:\n    </p>\n    <ul>\n      <li>\n        Use a higher-level connected component. Storybook helps you compose such data from the\n        \"args\" of child component stories\n      </li>\n      <li>\n        Assemble data in the page component from your services. You can mock these services out\n        using Storybook.\n      </li>\n    </ul>\n    <p>\n      Get a guided tutorial on component-driven development at\n      <a href=\"https://storybook.js.org/tutorials/\" target=\"_blank\" rel=\"noopener noreferrer\">\n        Storybook tutorials\n      </a>\n      . Read more in the\n      <a href=\"https://storybook.js.org/docs\" target=\"_blank\" rel=\"noopener noreferrer\"> docs </a>\n      .\n    </p>\n    <div class=\"tip-wrapper\">\n      <span class=\"tip\">Tip</span> Adjust the width of the canvas with the\n      <svg width=\"10\" height=\"10\" viewBox=\"0 0 12 12\" xmlns=\"http://www.w3.org/2000/svg\">\n        <g fill=\"none\" fillRule=\"evenodd\">\n          <path\n            d=\"M1.5 5.2h4.8c.3 0 .5.2.5.4v5.1c-.1.2-.3.3-.4.3H1.4a.5.5 0 01-.5-.4V5.7c0-.3.2-.5.5-.5zm0-2.1h6.9c.3 0 .5.2.5.4v7a.5.5 0 01-1 0V4H1.5a.5.5 0 010-1zm0-2.1h9c.3 0 .5.2.5.4v9.1a.5.5 0 01-1 0V2H1.5a.5.5 0 010-1zm4.3 5.2H2V10h3.8V6.2z\"\n            id=\"a\"\n            fill=\"#999\"\n          />\n        </g>\n      </svg>\n      Viewports addon in the toolbar\n    </div>\n  </section>\n</article>`,\n  styleUrls: ['./page.css'],\n})\nexport class PageComponent {\n  user: User | null = null;\n\n  doLogout() {\n    this.user = null;\n  }\n\n  doLogin() {\n    this.user = { name: 'Jane Doe' };\n  }\n\n  doCreateAccount() {\n    this.user = { name: 'Jane Doe' };\n  }\n}\n",
+            "assetsDirs": [],
+            "styleUrlsData": [
+                {
+                    "data": ".storybook-page {\n  margin: 0 auto;\n  padding: 48px 20px;\n  max-width: 600px;\n  color: #333;\n  font-size: 14px;\n  line-height: 24px;\n  font-family: 'Nunito Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;\n}\n\n.storybook-page h2 {\n  display: inline-block;\n  vertical-align: top;\n  margin: 0 0 4px;\n  font-weight: 700;\n  font-size: 32px;\n  line-height: 1;\n}\n\n.storybook-page p {\n  margin: 1em 0;\n}\n\n.storybook-page a {\n  color: inherit;\n}\n\n.storybook-page ul {\n  margin: 1em 0;\n  padding-left: 30px;\n}\n\n.storybook-page li {\n  margin-bottom: 8px;\n}\n\n.storybook-page .tip {\n  display: inline-block;\n  vertical-align: top;\n  margin-right: 10px;\n  border-radius: 1em;\n  background: #e7fdd8;\n  padding: 4px 12px;\n  color: #357a14;\n  font-weight: 700;\n  font-size: 11px;\n  line-height: 12px;\n}\n\n.storybook-page .tip-wrapper {\n  margin-top: 40px;\n  margin-bottom: 40px;\n  font-size: 13px;\n  line-height: 20px;\n}\n\n.storybook-page .tip-wrapper svg {\n  display: inline-block;\n  vertical-align: top;\n  margin-top: 3px;\n  margin-right: 4px;\n  width: 12px;\n  height: 12px;\n}\n\n.storybook-page .tip-wrapper svg path {\n  fill: #1ea7fd;\n}\n",
+                    "styleUrl": "./page.css"
+                }
+            ],
+            "stylesData": "",
+            "extends": []
+        }
+    ],
+    "modules": [],
+    "miscellaneous": {
+        "variables": [
+            {
+                "name": "appConfig",
+                "ctype": "miscellaneous",
+                "subtype": "variable",
+                "file": "src/app/app.config.ts",
+                "deprecated": false,
+                "deprecationMessage": "",
+                "type": "ApplicationConfig",
+                "defaultValue": "{\n  providers: [\n    provideBrowserGlobalErrorListeners(),\n    provideZoneChangeDetection({ eventCoalescing: true }),\n    provideRouter(routes)\n  ]\n}"
+            }
+        ],
+        "functions": [],
+        "typealiases": [],
+        "enumerations": [],
+        "groupedVariables": {
+            "src/app/app.config.ts": [
+                {
+                    "name": "appConfig",
+                    "ctype": "miscellaneous",
+                    "subtype": "variable",
+                    "file": "src/app/app.config.ts",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "ApplicationConfig",
+                    "defaultValue": "{\n  providers: [\n    provideBrowserGlobalErrorListeners(),\n    provideZoneChangeDetection({ eventCoalescing: true }),\n    provideRouter(routes)\n  ]\n}"
+                }
+            ]
+        },
+        "groupedFunctions": {},
+        "groupedEnumerations": {},
+        "groupedTypeAliases": {}
+    },
+    "routes": [],
+    "coverage": {
+        "count": 11,
+        "status": "low",
+        "files": [
+            {
+                "filePath": "src/app/app.config.ts",
+                "type": "variable",
+                "linktype": "miscellaneous",
+                "linksubtype": "variable",
+                "name": "appConfig",
+                "coveragePercent": 0,
+                "coverageCount": "0/1",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/app.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "App",
+                "coveragePercent": 0,
+                "coverageCount": "0/2",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/pages/home/home.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "Home",
+                "coveragePercent": 0,
+                "coverageCount": "0/1",
+                "status": "low"
+            },
+            {
+                "filePath": "src/stories/button.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "ButtonComponent",
+                "coveragePercent": 83,
+                "coverageCount": "5/6",
+                "status": "very-good"
+            },
+            {
+                "filePath": "src/stories/header.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "HeaderComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/5",
+                "status": "low"
+            },
+            {
+                "filePath": "src/stories/page.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "PageComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/5",
+                "status": "low"
+            },
+            {
+                "filePath": "src/stories/user.ts",
+                "type": "interface",
+                "linktype": "interface",
+                "name": "User",
+                "coveragePercent": 0,
+                "coverageCount": "0/2",
+                "status": "low"
+            }
+        ]
+    }
+}

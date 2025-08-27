@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* tokens em CSS vars (ponte Sass ↔ Tailwind) */
+:root { --primary: #2563eb; }
+
+/* exemplo com @apply (expandido pelo Tailwind) */
+.btn-primary {
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+  border-radius: 0.25rem;
+  color: #fff;
+  background-color: var(--primary);
+}
