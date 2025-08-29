@@ -1,0 +1,58 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+
+<Meta title="Pages/Atomic/Apresentação" />
+
+# Home — Documentação (Atomic)
+
+Esta doc mapeia cada bloco do `home.html` para Atomic Design, UX e critérios de aceite.
+
+## Topbar
+- **Atomic:** Organism (links = átomos, CTA = átomo).
+- **UX:** âncoras para `#o-que-e`, `#pilares`, `#vantagens`, `#desvantagens`, `#matriz`, `#anti`, `#faq`.
+- **A11y:** `<nav aria-label="Navegação principal">`.
+- **Aceite:** sticky + blur, CTA evidente.
+  
+## Hero
+- **Atomic:** Organism (headline, CTAs, KPIs).
+- **A11y:** `<h1>` único; imagens decorativas com `aria-hidden`.
+- **Aceite:** responsivo, KPIs legíveis.
+
+## “O que é”
+- **Atomic:** Organism com molecules informativas.
+- **DX:** `<pre>` com rolagem; não estourar layout.
+- **Aceite:** diagrama de pastas legível.
+
+## Pilares
+- **Atomic:** Organism (5 cards = molecules).
+- **Aceite:** grid `md:grid-cols-3` / `lg:grid-cols-5`, hover leve.
+
+## Vantagens
+- **Atomic:** Organism (cards).
+- **Aceite:** 6 cartões, textos curtos.
+
+## Desvantagens
+- **Atomic:** Organism (cards de risco).
+- **Aceite:** linguagem clara; 6 itens.
+
+## Matriz de decisão
+- **Atomic:** Organism (grade de critérios).
+- **Aceite:** divisores (`divide-x`) e contraste.
+
+## Anti-patterns
+- **Atomic:** Organism (cards “não faça”).
+- **Itens:** moléculas stateful, forks de átomos, naming ambíguo, ignorar tokens.
+
+## FAQ
+- **Atomic:** Organism (pergunta/resposta = molecules).
+- **Aceite:** 4 blocos, grid 2 colunas em `md`.
+
+## Footer
+- **Atomic:** Molecule simples.
+- **Aceite:** borda superior e tipografia discreta.
+
+---
+
+### Guia rápido (implantação)
+- Tokens → Átomos → Moléculas → Organismos → Templates → Páginas.
+- Storybook com controles/args; A11y (foco, contraste).
+- Métricas: reuso, lead time, bugs visuais, retrabalho CSS.

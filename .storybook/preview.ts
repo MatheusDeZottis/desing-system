@@ -1,17 +1,21 @@
-import type { Preview } from '@storybook/angular'
-import { setCompodocJson } from "@storybook/addon-docs/angular";
-import docJson from "../documentation.json";
-setCompodocJson(docJson);
+import type { Preview } from '@storybook/angular';
+import { themes } from 'storybook/theming';
 
 const preview: Preview = {
   parameters: {
-    controls: {
-      matchers: {
-       color: /(background|color)$/i,
-       date: /Date$/i,
-      },
+    layout: 'fullscreen',
+    // Docs (aba "Docs") usando dark:
+    docs: { theme: themes.dark },
+    // Canvas com fundo escuro por padrão (opcional)
+    backgrounds: {
+      default: 'dark',
+      values: [
+        { name: 'dark', value: '#0b1020' },
+        { name: 'light', value: '#ffffff' },
+        { name: 'transparent', value: 'transparent' },
+      ],
     },
   },
+  tags: ['autodocs'],
 };
-
 export default preview;

@@ -1,0 +1,8 @@
+{
+  "files.associations": { "*.mdx": "mdx" },
+  "tailwindCSS.includeLanguages": { "mdx": "html" },
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore"
+}
+
+
